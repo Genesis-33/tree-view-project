@@ -1,0 +1,82 @@
+.tree-container {
+  border: 1px solid #d1d5db;
+  font-family: Arial, sans-serif;
+  max-width: 600px;
+  margin: 20px auto;
+  padding: 20px;
+  background: #ffffff; 
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.tree-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 6px 10px;
+  border-radius: 4px;
+  transition: background 0.2s;
+}
+
+.tree-row:hover {
+  background: #f3f4f6;
+}
+
+button {
+  padding: 4px 12px;
+  cursor: pointer;
+  border: 1px solid #d1d5db;
+  background: #ffffff;
+  color: #374151;
+  border-radius: 4px;
+  font-size: 13px;
+}
+
+button:hover {
+  background: #e5e7eb;
+  border-color: #9ca3af;
+}
+
+input {
+  padding: 5px;
+  border: 1px solid #d1d5db;
+  border-radius: 4px;
+  outline: none;
+}
+
+input:focus {
+  border-color: #3b82f6;
+}
+
+.tree-node-wrapper {
+  margin-left: 20px;
+  border-left: 1px solid #e5e7eb;
+  padding-left: 15px;
+}
+
+.btn-group {
+  display: none; 
+  gap: 6px;
+  margin-left: auto; 
+}
+
+.tree-row:hover .btn-group {
+  display: flex;
+}
+
+.tree-node-wrapper[draggable="true"]:active {
+  opacity: 0.5;
+  cursor: grabbing;
+}
+
+.tree-row:drag-over {
+  background: #e0f2fe; 
+  border: 1px dashed #3b82f6;
+}
+
+.icon {
+  background-color: wheat;
+  color: green;
+  border: 2px solid #d1d5db;
+  border-radius: 4px;
+}
